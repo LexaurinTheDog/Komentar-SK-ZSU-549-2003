@@ -34,6 +34,11 @@ Možnosť požiadať sudcu o odňatie veci upravuje § 3 ods. 4 v rámci ustanov
 
 Príklad: Rozvrh práce okresného súdu určí, že súdni tajomníci oddelenia opatrovníckych vecí konajú v agende podľa § 10 ods. 2 písm. a) na základe poverenia sudcu daného oddelenia. Takéto poverenie spĺňa požiadavky odsekov 3 aj 4.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/11/2023](https://obcan.justice.sk/content/public/item/eb89f814-db25-4919-85e0-fa9b626da7d5) — 14. 11. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-11-2023.md)
+  > „Z čl. 142 ods. 3 Ústavy Slovenskej republiky, ale aj ustanovení § 3 ods. 3, § 5 až 8, resp. § 9 ods. 3, § 10 a 11 zákona č. 549/2003 Z. z. o súdnych úradníkoch vyplýva, že súdni úradníci vykonávajú svoje úlohy zásadne na základe poverenia sudcu. Podľa § 13 ods. 2, 3 a 5 zákona č. 757/ 2004 Z. z. sú súdni úradníci zaradení do súdnych oddelení, ktoré sa vytvárajú pre sudcu na výkon súdnictva a ten im ukladá úlohy, keďže podľa § 3 ods. 3 cit. zák. súdnictvo vykonávajú zásadne sudcovia.“
+
 #### Úkony súdneho tajomníka
 
 ### § 10
@@ -111,6 +116,11 @@ Odsek 3 obsahuje rozsiahly výpočet úkonov, ktoré súdny tajomník „môže�
 Odsek 4 zakazuje súdnemu tajomníkovi vydať rozhodnutie, proti ktorému zákon pripúšťa odvolanie alebo kasačnú sťažnosť, a tým zrkadlí § 6 ods. 2.
 
 Príklad: Na prieskumnom pojednávaní bola popretá pohľadávka veriteľa, ktorý sa pojednávania nezúčastnil. Súdny tajomník vyhotoví rozhodnutie, ktorým veriteľa o popretí upovedomí a určí mu lehotu na podanie žaloby (odsek 3 písm. f).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/11/2023](https://obcan.justice.sk/content/public/item/eb89f814-db25-4919-85e0-fa9b626da7d5) — 14. 11. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-11-2023.md)
+  > „Z čl. 142 ods. 3 Ústavy Slovenskej republiky, ale aj ustanovení § 3 ods. 3, § 5 až 8, resp. § 9 ods. 3, § 10 a 11 zákona č. 549/2003 Z. z. o súdnych úradníkoch vyplýva, že súdni úradníci vykonávajú svoje úlohy zásadne na základe poverenia sudcu. Podľa § 13 ods. 2, 3 a 5 zákona č. 757/ 2004 Z. z. sú súdni úradníci zaradení do súdnych oddelení, ktoré sa vytvárajú pre sudcu na výkon súdnictva a ten im ukladá úlohy, keďže podľa § 3 ods. 3 cit. zák. súdnictvo vykonávajú zásadne sudcovia.“
 
 ### § 11
 
